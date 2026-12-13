@@ -37,7 +37,7 @@
 	"devDependencies": {
 		"@biomejs/biome": "2.6.10",
 		"@playwright/test": "1.65.2",
-		"@types/node": "24.19.4",
+		"@types/node": "24.19.5",
 		"@types/react": "19.3.3",
 		"@types/react-dom": "19.3.0",
 		"firebase-tools": "15.39.0",
