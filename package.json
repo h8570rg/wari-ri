@@ -27,7 +27,7 @@
 		"@mantine/core": "9.9.2",
 		"@mantine/form": "9.9.2",
 		"@mantine/hooks": "9.9.2",
-		"@tabler/icons-react": "3.63.0",
+		"@tabler/icons-react": "3.64.0",
 		"firebase": "13.5.1",
 		"next": "16.5.3",
 		"react": "19.3.1",
